@@ -1,8 +1,19 @@
-ipykernel==7.4.0
-matplotlib==3.11.2
-numpy==2.5.5
-opencv-python==5.1.0.95
-pillow==13.0.0
-scikit-learn==1.9.1
-scipy==1.18.1
-tensorflow==2.22.0
+# ==============================================================================
+# Dependencias del Proyecto: Deteccion Dermatologica con CNN (AE1.CD3.11)
+# Entorno probado: Python 3.12 (Windows)
+#
+# Comando de instalacion automatica:
+#   pip install -r requirements.txt
+#
+# Comandos individuales de instalacion:
+#   pip install tensorflow numpy opencv-python pillow scipy matplotlib scikit-learn ipykernel
+# ==============================================================================
+
+tensorflow
+numpy
+opencv-python
+pillow
+scipy
+matplotlib
+scikit-learn
+ipykernel
