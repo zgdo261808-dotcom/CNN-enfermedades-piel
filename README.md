@@ -32,5 +32,3 @@ Abrir `01_exploracion_datos.ipynb` (está en la raíz del repositorio) con Jupyt
 - Umbral optimizado: 0.76. Se elige con validación + imágenes «otros», buscando solo entre 0.75 y 0.80.
 - Con el umbral: rechaza 3 de 12 objetos que no son piel y conserva 25 de 60 aciertos. La exactitud balanceada pasa de 26.7 % (sin umbral) a 33.3 %.
 - Limitación: la red da mucha confianza a imágenes que no son piel (89.7 % en promedio).
-
-Los cambios respecto a la versión con MobileNetV2 están en `CAMBIOS_CODIGO.md`.
